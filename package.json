@@ -1,0 +1,13 @@
+{
+  "name": "nexora-hrms-enterprise",
+  "version": "2.0.0",
+  "description": "Nexora HRMS \u2014 Full-Stack Enterprise People Operations Platform with Biometric Integration, RBAC, Automated Mailing & Government-Grade Security",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "nodemailer": "^6.9.15"
+  }
+}
